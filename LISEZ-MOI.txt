@@ -1,0 +1,25 @@
+PORTFOLIO US EXPERIENCE : MISE EN LIGNE
+
+Ce dossier contient un site d'une seule page (index.html). Aucune installation n'est nécessaire.
+
+OPTION A : VERCEL (en ligne de commande)
+1. Installez Node.js (nodejs.org) si ce n'est pas déjà fait.
+2. Ouvrez un terminal dans ce dossier.
+3. Tapez : npx vercel
+4. Connectez-vous à votre compte Vercel quand il le demande, puis acceptez les choix par défaut.
+5. Pour obtenir l'adresse définitive : npx vercel --prod
+   Vercel affiche l'adresse publique (par exemple https://nom-du-projet.vercel.app).
+
+OPTION B : VERCEL via GitHub
+1. Créez un dépôt GitHub et envoyez-y le contenu de ce dossier.
+2. Sur vercel.com : Add New > Project > Import le dépôt > Deploy.
+
+OPTION C : NETLIFY DROP (la plus simple, sans ligne de commande)
+1. Allez sur app.netlify.com/drop.
+2. Glissez le dossier entier dans la page.
+3. Netlify donne une adresse publique tout de suite.
+
+APRÈS LA MISE EN LIGNE
+- Ouvrez l'adresse dans une fenêtre de navigation privée pour vérifier qu'elle s'affiche sans connexion.
+- Collez cette adresse sur la plateforme du cours.
+- Pour modifier le texte, ouvrez index.html dans un éditeur de texte, changez-le, puis relancez la mise en ligne.
